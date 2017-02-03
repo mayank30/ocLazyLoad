@@ -70,3 +70,5 @@ node_modules/*
 npm-debug.log
 bower_components
 coverage
+config.bat
+node_modules
